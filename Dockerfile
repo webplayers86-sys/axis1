@@ -12,7 +12,7 @@ WORKDIR /var/www/html
 RUN mkdir /tmp/render-php-dependencies \
     && COMPOSER_ALLOW_SUPERUSER=1 composer --working-dir=/tmp/render-php-dependencies \
        require 'phpmailer/phpmailer:^7.4.1' \
-       --no-dev --no-interaction --prefer-dist --no-progress \
+             --update-no-dev --no-interaction --prefer-dist --no-progress \
     && mv /tmp/render-php-dependencies/vendor /var/www/html/vendor \
     && rm -rf /tmp/render-php-dependencies
 COPY composer.json ./

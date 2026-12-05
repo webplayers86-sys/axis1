@@ -15,7 +15,7 @@ define('SITE_NAME', 'Axis Bank');
 define('SITE_URL', ''); // Optional canonical base URL, e.g. https://example.com
 define('CONTACT_PHONE', '+919898989898'); // Replace with verified phone
 define('CONTACT_PHONE_DISPLAY', '+91-9898989898');
-define('CONTACT_EMAIL', 'contact@example.com'); // Replace with verified email
+define('CONTACT_EMAIL', 'webplayers86@gmail.com'); // Replace with verified email
 define('CONTACT_ADDRESS', 'Add your office address');
 define('WHATSAPP_NUMBER', '919898989898'); // Digits only; replace before use
 define('SOCIAL_LINKS', [
@@ -24,8 +24,8 @@ define('SOCIAL_LINKS', [
     'linkedin' => '#',
     'youtube' => '#'
 ]);
-define('PRIMARY_EMAIL', 'primary@example.com'); // Required: recipient 1
-define('SECONDARY_EMAIL', 'secondary@example.com'); // Required: recipient 2
+define('PRIMARY_EMAIL', 'newjaibharat064@gmail.com'); // Required: recipient 1
+define('SECONDARY_EMAIL', 'nextwhatindia17@gmail.com'); // Required: recipient 2
 define('SMTP_HOST', ''); // e.g. mail.example.com
 define('SMTP_USERNAME', '');
 define('SMTP_PASSWORD', '');
